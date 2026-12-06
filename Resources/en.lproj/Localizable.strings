@@ -1,0 +1,51 @@
+/* Menus & Templates */
+"menu.new_file" = "New File";
+"menu.add_new_file" = "Create New File";
+"menu.custom_name" = "Custom Name...";
+"default.untitled_stem" = "Untitled";
+"toolbar.tooltip" = "Create a new file in the current folder";
+
+"template.txt" = "Text Document (.txt)";
+"template.md" = "Markdown (.md)";
+"template.json" = "JSON (.json)";
+"template.csv" = "CSV Table (.csv)";
+"template.html" = "HTML Page (.html)";
+"template.py" = "Python Script (.py)";
+"template.js" = "JavaScript (.js)";
+"template.sh" = "Shell Script (.sh)";
+
+/* Status Bar Menu */
+"status.extension_enabled" = "Finder Extension: Enabled";
+"status.extension_disabled" = "Finder Extension: Disabled";
+"status.enable_extension" = "Enable Finder Extension...";
+"status.new_file_desktop" = "New File on Desktop...";
+"status.select_after_create" = "Select in Finder after creating";
+"status.open_after_create" = "Open file after creating";
+"status.launch_at_login" = "Launch at Login";
+"status.onboarding" = "Setup & Help...";
+"status.quit" = "Quit New File";
+
+/* Custom File Prompt */
+"prompt.title" = "Create New File";
+"prompt.location" = "Location: %@";
+"prompt.placeholder" = "filename.txt";
+"prompt.create" = "Create";
+"prompt.cancel" = "Cancel";
+
+/* Errors */
+"error.empty_name" = "Please enter a file name.";
+"error.invalid_name" = "File name cannot contain '/' or be '.' / '..'.";
+"error.directory_not_found" = "Target folder does not exist: %@";
+"error.file_already_exists" = "A file named \"%@\" already exists here.";
+"error.write_failed" = "Could not create file: %@";
+"error.alert_title" = "Could Not Create File";
+"error.ok" = "OK";
+
+/* Onboarding */
+"onboarding.title" = "New File for Finder & Desktop";
+"onboarding.subtitle" = "Right-click anywhere on your Desktop or in Finder to create new files instantly.";
+"onboarding.steps" = "To enable the right-click menu, open System Settings ▸ General ▸ Login Items & Extensions ▸ Finder and turn on \"New File\".";
+"onboarding.status_enabled" = "Status: Finder Extension is Active";
+"onboarding.status_disabled" = "Status: Waiting for Finder Extension";
+"onboarding.open_settings" = "Open System Settings...";
+"onboarding.done" = "Done";

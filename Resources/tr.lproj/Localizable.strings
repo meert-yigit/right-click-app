@@ -1,0 +1,51 @@
+/* Menus & Templates */
+"menu.new_file" = "Yeni Dosya";
+"menu.add_new_file" = "Yeni Dosya Oluştur";
+"menu.custom_name" = "Özel İsimle...";
+"default.untitled_stem" = "Adsız";
+"toolbar.tooltip" = "Bulunan klasörde yeni dosya oluştur";
+
+"template.txt" = "Metin Dosyası (.txt)";
+"template.md" = "Markdown (.md)";
+"template.json" = "JSON (.json)";
+"template.csv" = "CSV Tablosu (.csv)";
+"template.html" = "HTML Sayfası (.html)";
+"template.py" = "Python Betiği (.py)";
+"template.js" = "JavaScript (.js)";
+"template.sh" = "Kabuk Betiği (.sh)";
+
+/* Status Bar Menu */
+"status.extension_enabled" = "Finder Genişletmesi: Etkin";
+"status.extension_disabled" = "Finder Genişletmesi: Devre Dışı";
+"status.enable_extension" = "Finder Genişletmesini Etkinleştir...";
+"status.new_file_desktop" = "Masaüstünde Yeni Dosya...";
+"status.select_after_create" = "Oluşturduktan sonra Finder'da seç";
+"status.open_after_create" = "Oluşturduktan sonra dosyayı aç";
+"status.launch_at_login" = "Oturum Açıldığında Başlat";
+"status.onboarding" = "Kurulum ve Yardım...";
+"status.quit" = "Yeni Dosya'dan Çık";
+
+/* Custom File Prompt */
+"prompt.title" = "Yeni Dosya Oluştur";
+"prompt.location" = "Konum: %@";
+"prompt.placeholder" = "dosya_adi.txt";
+"prompt.create" = "Oluştur";
+"prompt.cancel" = "Vazgeç";
+
+/* Errors */
+"error.empty_name" = "Lütfen bir dosya adı girin.";
+"error.invalid_name" = "Dosya adı '/' içeremez ve '.' veya '..' olamaz.";
+"error.directory_not_found" = "Hedef klasör bulunamadı: %@";
+"error.file_already_exists" = "Bu konumda \"%@\" adlı bir dosya zaten var.";
+"error.write_failed" = "Dosya oluşturulamadı: %@";
+"error.alert_title" = "Dosya Oluşturulamadı";
+"error.ok" = "Tamam";
+
+/* Onboarding */
+"onboarding.title" = "Masaüstü ve Finder için Yeni Dosya";
+"onboarding.subtitle" = "Masaüstünde veya herhangi bir Finder klasöründe sağ tıklayarak anında yeni dosya oluşturun.";
+"onboarding.steps" = "Sağ tık menüsünü etkinleştirmek için Sistem Ayarları ▸ Genel ▸ Giriş Öğeleri ve Genişletmeler ▸ Finder bölümünden \"Yeni Dosya\" seçeneğini açın.";
+"onboarding.status_enabled" = "Durum: Finder Genişletmesi Etkin";
+"onboarding.status_disabled" = "Durum: Finder Genişletmesi Bekleniyor";
+"onboarding.open_settings" = "Sistem Ayarlarını Aç...";
+"onboarding.done" = "Tamam";

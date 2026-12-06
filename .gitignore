@@ -1,0 +1,5 @@
+build/
+DerivedData/
+*.xcuserdata
+.DS_Store
+NewFile.xcodeproj/project.xcworkspace/xcuserdata/

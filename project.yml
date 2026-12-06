@@ -1,0 +1,83 @@
+name: NewFile
+options:
+  bundleIdPrefix: com.appleecosystemfree
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  knownRegions:
+    - en
+    - tr
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  NewFile:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: Shared
+      - path: Resources
+    entitlements:
+      path: App/NewFile.entitlements
+    settings:
+      base:
+        INFOPLIST_FILE: App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.appleecosystemfree.rightclick
+        PRODUCT_NAME: NewFile
+        ENABLE_APP_SANDBOX: NO
+        COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - target: FinderExtension
+      - sdk: FinderSync.framework
+      - sdk: ServiceManagement.framework
+
+  FinderExtension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: FinderExtension
+      - path: Shared
+      - path: Resources
+    entitlements:
+      path: FinderExtension/FinderExtension.entitlements
+    settings:
+      base:
+        INFOPLIST_FILE: FinderExtension/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.appleecosystemfree.rightclick.FinderExtension
+        PRODUCT_NAME: FinderExtension
+        PRODUCT_MODULE_NAME: FinderExtension
+        ENABLE_APP_SANDBOX: YES
+        SKIP_INSTALL: YES
+    dependencies:
+      - sdk: FinderSync.framework
+
+  NewFileTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+      - path: Shared
+      - path: App/FileCreator.swift
+      - path: Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appleecosystemfree.rightclick.Tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  NewFile:
+    build:
+      targets:
+        NewFile: all
+        NewFileTests: [test]
+    test:
+      targets:
+        - NewFileTests
